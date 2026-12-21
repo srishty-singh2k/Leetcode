@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/srishty-singh2k/Leetcode/tree/main/0189-rotate-array/) | Medium |
 | [0217-contains-duplicate](https://github.com/srishty-singh2k/Leetcode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/srishty-singh2k/Leetcode/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/srishty-singh2k/Leetcode/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/srishty-singh2k/Leetcode/tree/main/0283-move-zeroes/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/srishty-singh2k/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [1470-shuffle-the-array](https://github.com/srishty-singh2k/Leetcode/tree/main/1470-shuffle-the-array/) | Easy |
@@ -30,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/srishty-singh2k/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/srishty-singh2k/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/srishty-singh2k/Leetcode/tree/main/0242-valid-anagram/) | Easy |
+| [0268-missing-number](https://github.com/srishty-singh2k/Leetcode/tree/main/0268-missing-number/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/srishty-singh2k/Leetcode/tree/master/0347-top-k-frequent-elements) |
 ## Sorting
 | Problem Name | Difficulty |
@@ -38,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/srishty-singh2k/Leetcode/tree/main/0049-group-anagrams/) | Medium |
 | [0217-contains-duplicate](https://github.com/srishty-singh2k/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/srishty-singh2k/Leetcode/tree/main/0242-valid-anagram/) | Easy |
+| [0268-missing-number](https://github.com/srishty-singh2k/Leetcode/tree/main/0268-missing-number/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/srishty-singh2k/Leetcode/tree/master/0347-top-k-frequent-elements) |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -99,10 +102,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0078-subsets](https://github.com/srishty-singh2k/Leetcode/tree/main/0078-subsets/) | Medium |
+| [0268-missing-number](https://github.com/srishty-singh2k/Leetcode/tree/main/0268-missing-number/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/srishty-singh2k/Leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0268-missing-number](https://github.com/srishty-singh2k/Leetcode/tree/main/0268-missing-number/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -174,4 +179,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0189-rotate-array](https://github.com/srishty-singh2k/Leetcode/tree/main/0189-rotate-array/) | Medium |
+| [0268-missing-number](https://github.com/srishty-singh2k/Leetcode/tree/main/0268-missing-number/) | Easy |
 <!---LeetCode Topics End-->
